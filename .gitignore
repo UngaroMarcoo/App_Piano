@@ -1,0 +1,35 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+.fseventsd
+Icon?
+
+# Env e segreti
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Editor
+.vscode/
+.idea/
+*.swp
+
+# Xcode / Swift
+build/
+DerivedData/
+xcuserdata/
+.build/
+
+# Node
+node_modules/
+dist/
+*.log
+
+# Impostazioni locali Claude
+.claude/settings.local.json
